@@ -96,6 +96,8 @@ const arabicTranslations = {
   signInGoogle: "تسجيل الدخول باستخدام Google",
   signOut: "تسجيل الخروج",
   shareStory: "شارك قصتك",
+  switchToEnglish: "التبديل إلى الإنجليزية",
+  switchToArabic: "التبديل إلى العربية",
   heroEyebrow: "مصر بطريقتك",
   heroTitle: "كل رحلة<br />تترك <em>حكاية.</em>",
   heroDescription: "اكتشف وجهتك القادمة من خلال عيون من زاروها.",
@@ -281,7 +283,7 @@ function applyLanguage() {
     const rating = Number(button.dataset.rating);
     const englishLabel = `${rating} ${rating === 1 ? "star" : "stars"}`;
     button.setAttribute("aria-label", language === "ar"
-      ? (rating === 1 ? arabicTranslations.starOne : arabicTranslations.starMany.replace("{rating}", rating))
+      ? (rating === 1 ? arabicTranslations.starOne : arabicTranslations.starMany.replace("{rating}", rating.toLocaleString("ar-EG")))
       : englishLabel);
   });
 
@@ -291,7 +293,10 @@ function applyLanguage() {
     : `${translate("uploadDrop", "Drop a photo here, or")} <u>${translate("uploadBrowse", "browse")}</u>`;
   languageToggle.textContent = language === "ar" ? "English" : "العربية";
   languageToggle.setAttribute("lang", language === "ar" ? "en" : "ar");
-  languageToggle.setAttribute("aria-label", language === "ar" ? "Switch language to English" : "Switch language to Arabic");
+  languageToggle.setAttribute("aria-label", translate(
+    language === "ar" ? "switchToEnglish" : "switchToArabic",
+    language === "ar" ? "Switch language to English" : "Switch language to Arabic",
+  ));
 
   if (selectedRating) {
     document.querySelector("#rating-text").textContent = translate("selectedRating", "{rating} out of 5")

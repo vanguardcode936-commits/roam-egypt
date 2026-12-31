@@ -13,27 +13,28 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#" aria-label="Roam Egypt home">
+      <a class="brand" href="#" aria-label="Roam Egypt home" data-i18n-aria="homeLabel">
         <span class="brand-mark" aria-hidden="true">ر</span>
         <span>ROAM <span class="brand-light">EGYPT</span></span>
       </a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a class="nav-link active" href="#discover">Discover</a>
-        <a class="nav-link" href="#map-section">Explore map</a>
-        <a class="nav-link" href="#about">Our story</a>
+      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language to Arabic">العربية</button>
+      <nav class="main-nav" aria-label="Main navigation" data-i18n-aria="mainNavigation">
+        <a class="nav-link active" href="#discover" data-i18n="navDiscover">Discover</a>
+        <a class="nav-link" href="#map-section" data-i18n="navMap">Explore map</a>
+        <a class="nav-link" href="#about" data-i18n="navStory">Our story</a>
       </nav>
       <div class="header-actions">
         <div class="auth-slot">
-          <div id="google-signin" aria-label="Sign in with Google"></div>
+          <div id="google-signin" aria-label="Sign in with Google" data-i18n-aria="signInGoogle"></div>
           <div class="google-user" id="google-user" hidden>
             <img id="google-avatar" alt="" />
             <span class="google-user-label"><strong id="google-name"></strong><small id="google-email"></small></span>
-            <button class="sign-out-button" id="google-signout" type="button">Sign out</button>
+            <button class="sign-out-button" id="google-signout" type="button" data-i18n="signOut">Sign out</button>
           </div>
           <span class="auth-status" id="google-auth-status" role="status" hidden></span>
         </div>
-        <button class="button button-dark header-cta" id="open-story" type="button" aria-label="Share your story">
-          <span aria-hidden="true">＋</span><span class="header-cta-label">Share your story</span>
+        <button class="button button-dark header-cta" id="open-story" type="button" aria-label="Share your story" data-i18n-aria="shareStory">
+          <span aria-hidden="true">＋</span><span class="header-cta-label" data-i18n="shareStory">Share your story</span>
         </button>
       </div>
     </header>
@@ -42,46 +43,46 @@
       <section class="hero" id="about">
         <div class="hero-shade"></div>
         <div class="hero-copy">
-          <span class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> YOUR EGYPT, YOUR WAY</span>
-          <h1>Every journey<br />leaves a <em>story.</em></h1>
-          <p>Find your next favourite place through the eyes of the people who’ve been there.</p>
-          <a class="button button-light" href="#discover">Explore the stories <span aria-hidden="true">↗</span></a>
+          <span class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> <span data-i18n="heroEyebrow">YOUR EGYPT, YOUR WAY</span></span>
+          <h1 data-i18n-html="heroTitle">Every journey<br />leaves a <em>story.</em></h1>
+          <p data-i18n="heroDescription">Find your next favourite place through the eyes of the people who’ve been there.</p>
+          <a class="button button-light" href="#discover"><span data-i18n="heroExplore">Explore the stories</span><span aria-hidden="true">↗</span></a>
         </div>
-        <div class="hero-caption"><span class="caption-dot"></span> Giza Plateau · Egypt</div>
-        <div class="hero-count"><strong>01</strong><span> / A COUNTRY<br />OF STORIES</span></div>
+        <div class="hero-caption"><span class="caption-dot"></span> <span data-i18n="heroCaption">Giza Plateau · Egypt</span></div>
+        <div class="hero-count"><strong>01</strong><span data-i18n-html="heroCount"> / A COUNTRY<br />OF STORIES</span></div>
       </section>
 
-      <section class="intro-row" aria-label="About the community">
+      <section class="intro-row" aria-label="About the community" data-i18n-aria="aboutCommunity">
         <div>
-          <span class="eyebrow"><span class="eyebrow-line"></span> MADE BY TRAVELLERS</span>
-          <p class="intro-text">Real places. <em>Real memories.</em> A little inspiration for wherever you’re headed.</p>
+          <span class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="introEyebrow">MADE BY TRAVELLERS</span></span>
+          <p class="intro-text" data-i18n-html="introText">Real places. <em>Real memories.</em> A little inspiration for wherever you’re headed.</p>
         </div>
         <div class="community-stats">
-          <div><strong id="story-count">1,284</strong><span>STORIES SHARED</span></div>
-          <div><strong>32</strong><span>PLACES TO FIND</span></div>
-          <div><strong>4.9 <span class="stat-star">★</span></strong><span>COMMUNITY RATING</span></div>
+          <div><strong id="story-count">1,284</strong><span data-i18n="statsStories">STORIES SHARED</span></div>
+          <div><strong>32</strong><span data-i18n="statsPlaces">PLACES TO FIND</span></div>
+          <div><strong>4.9 <span class="stat-star">★</span></strong><span data-i18n="statsRating">COMMUNITY RATING</span></div>
         </div>
       </section>
 
       <section class="explore-section" id="discover">
         <div class="section-heading">
           <div>
-            <span class="eyebrow"><span class="eyebrow-line"></span> THE COMMUNITY’S EGYPT</span>
-            <h2>See it through <em>their eyes.</em></h2>
+            <span class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="sectionEyebrow">THE COMMUNITY’S EGYPT</span></span>
+            <h2 data-i18n-html="sectionTitle">See it through <em>their eyes.</em></h2>
           </div>
-          <button class="text-link" id="view-all" type="button">View all stories <span aria-hidden="true">↗</span></button>
+          <button class="text-link" id="view-all" type="button"><span data-i18n="viewAll">View all stories</span><span aria-hidden="true">↗</span></button>
         </div>
         <div class="explore-layout">
           <aside class="map-card" id="map-section">
             <div class="map-heading">
               <div>
-                <span class="eyebrow">FIND YOUR WAY</span>
-                <h3>Explore the map</h3>
+                <span class="eyebrow" data-i18n="mapEyebrow">FIND YOUR WAY</span>
+                <h3 data-i18n="mapTitle">Explore the map</h3>
               </div>
-              <span class="map-compass" aria-label="North">N <span>↑</span></span>
+              <span class="map-compass" aria-label="North" data-i18n-aria="north"><span class="compass-label" data-i18n="northShort">N</span><span>↑</span></span>
             </div>
-            <div class="map-art" role="group" aria-label="Map of Egypt. Select a marker to filter stories by place.">
-              <svg class="egypt-map" viewBox="0 0 360 430" role="img" aria-label="Illustrated map showing Egypt and the Nile">
+            <div class="map-art" role="group" aria-label="Map of Egypt. Select a marker to filter stories by place." data-i18n-aria="mapGroup">
+              <svg class="egypt-map" viewBox="0 0 360 430" role="img" aria-label="Illustrated map showing Egypt and the Nile" data-i18n-aria="mapDescription">
                 <defs>
                   <pattern id="map-grid" width="32" height="32" patternUnits="userSpaceOnUse">
                     <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#dfd8c9" stroke-width=".7" />
@@ -93,10 +94,10 @@
                 <path class="map-border" d="M80 43 L226 31 L246 57 L278 66 L282 94 L316 100 L333 133 L306 164 L299 185 L279 225 L291 253 L273 289 L268 329 L245 369 L226 405 L198 391 L185 365 L177 338 L165 305 L156 274 L145 242 L128 222 L108 205 L100 180 L88 154 L73 131 L62 108 L66 83 Z" />
                 <path class="nile-river" d="M211 390 C207 350 213 320 204 290 C196 260 199 228 194 204 C190 180 196 158 187 133 C183 116 190 99 186 82" />
                 <path class="nile-delta" d="M186 82 L162 67 M186 82 L177 56 M186 82 L205 60 M186 82 L222 72" />
-                <text x="112" y="292" class="map-label muted-label">LIBYA</text>
-                <text x="103" y="398" class="map-label muted-label">SUDAN</text>
-                <text x="306" y="193" class="map-label muted-label rotate-label">RED SEA</text>
-                <text x="120" y="24" class="map-label water-label">MEDITERRANEAN SEA</text>
+                <text x="112" y="292" class="map-label muted-label" data-i18n="mapLibya">LIBYA</text>
+                <text x="103" y="398" class="map-label muted-label" data-i18n="mapSudan">SUDAN</text>
+                <text x="306" y="193" class="map-label muted-label rotate-label" data-i18n="mapRedSea">RED SEA</text>
+                <text x="120" y="24" class="map-label water-label" data-i18n="mapMediterranean">MEDITERRANEAN SEA</text>
               </svg>
               <button class="map-pin pin-alexandria" data-place="Alexandria" aria-label="Show Alexandria stories"><span></span></button>
               <button class="map-pin pin-cairo" data-place="Cairo" aria-label="Show Cairo stories"><span></span></button>
@@ -105,87 +106,87 @@
               <button class="map-pin pin-hurghada" data-place="Hurghada" aria-label="Show Hurghada stories"><span></span></button>
               <button class="map-pin pin-luxor" data-place="Luxor" aria-label="Show Luxor stories"><span></span></button>
               <button class="map-pin pin-aswan" data-place="Aswan" aria-label="Show Aswan stories"><span></span></button>
-              <span class="map-city city-alexandria">Alexandria</span>
-              <span class="map-city city-cairo">Cairo</span>
-              <span class="map-city city-giza">Giza</span>
-              <span class="map-city city-luxor">Luxor</span>
-              <span class="map-city city-aswan">Aswan</span>
+              <span class="map-city city-alexandria" data-place-label="Alexandria">Alexandria</span>
+              <span class="map-city city-cairo" data-place-label="Cairo">Cairo</span>
+              <span class="map-city city-giza" data-place-label="Giza">Giza</span>
+              <span class="map-city city-luxor" data-place-label="Luxor">Luxor</span>
+              <span class="map-city city-aswan" data-place-label="Aswan">Aswan</span>
             </div>
             <div class="map-footer">
-              <span><i class="legend-dot"></i> Places visited</span>
-              <button id="clear-filter" type="button">Show all places <span>↗</span></button>
+              <span><i class="legend-dot"></i> <span data-i18n="placesVisited">Places visited</span></span>
+              <button id="clear-filter" type="button"><span data-i18n="showAllPlaces">Show all places</span> <span>↗</span></button>
             </div>
           </aside>
 
           <div class="stories-panel">
             <div class="stories-toolbar">
-              <div class="filter-chips" role="group" aria-label="Filter stories by place">
-                <button class="chip selected" type="button" data-filter="All">All stories <span id="all-count">06</span></button>
-                <button class="chip" type="button" data-filter="Cairo">Cairo</button>
-                <button class="chip" type="button" data-filter="Giza">Giza</button>
-                <button class="chip" type="button" data-filter="Luxor">Luxor</button>
-                <button class="chip" type="button" data-filter="Aswan">Aswan</button>
-                <button class="chip" type="button" data-filter="Alexandria">Alexandria</button>
+              <div class="filter-chips" role="group" aria-label="Filter stories by place" data-i18n-aria="filterByPlace">
+                <button class="chip selected" type="button" data-filter="All"><span data-i18n="filterAll">All stories</span> <span id="all-count">06</span></button>
+                <button class="chip" type="button" data-filter="Cairo"><span data-place-label="Cairo">Cairo</span></button>
+                <button class="chip" type="button" data-filter="Giza"><span data-place-label="Giza">Giza</span></button>
+                <button class="chip" type="button" data-filter="Luxor"><span data-place-label="Luxor">Luxor</span></button>
+                <button class="chip" type="button" data-filter="Aswan"><span data-place-label="Aswan">Aswan</span></button>
+                <button class="chip" type="button" data-filter="Alexandria"><span data-place-label="Alexandria">Alexandria</span></button>
               </div>
               <label class="search-box">
                 <span aria-hidden="true">⌕</span>
-                <input id="story-search" type="search" placeholder="Search stories..." aria-label="Search stories" />
+                <input id="story-search" type="search" placeholder="Search stories..." aria-label="Search stories" data-i18n-placeholder="searchPlaceholder" data-i18n-aria="searchLabel" />
               </label>
             </div>
             <div class="story-grid" id="story-grid" aria-live="polite"></div>
-            <p class="empty-state" id="empty-state" hidden>No stories found for this search. Try another place or keyword.</p>
+            <p class="empty-state" id="empty-state" data-i18n="emptyState" hidden>No stories found for this search. Try another place or keyword.</p>
             <div class="stories-bottom">
-              <span>Showing <strong id="showing-count">6</strong> stories from the community</span>
-              <button class="button button-outline" id="load-more" type="button">Load more stories <span aria-hidden="true">↓</span></button>
+              <span id="showing-summary">Showing 6 stories from the community</span>
+              <button class="button button-outline" id="load-more" type="button"><span data-i18n="loadMore">Load more stories</span> <span aria-hidden="true">↓</span></button>
             </div>
           </div>
         </div>
       </section>
       <footer class="site-footer">
         <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">ر</span><span>ROAM <span class="brand-light">EGYPT</span></span></a>
-        <span>Made for the love of getting lost.</span>
-        <a href="#discover">Back to the stories ↑</a>
+        <span data-i18n="footerTagline">Made for the love of getting lost.</span>
+        <a href="#discover" data-i18n="footerBack">Back to the stories ↑</a>
       </footer>
     </main>
 
     <dialog class="story-dialog" id="story-dialog" aria-labelledby="dialog-title">
       <form class="story-form" id="story-form">
-        <button class="dialog-close" id="close-dialog" type="button" aria-label="Close form">×</button>
-        <span class="eyebrow"><span class="eyebrow-line"></span> ADD TO THE JOURNEY</span>
-        <h2 id="dialog-title">Share your <em>story.</em></h2>
-        <p class="form-intro">A place you loved, a moment you’ll remember. Let’s see Egypt through your eyes.</p>
+        <button class="dialog-close" id="close-dialog" type="button" aria-label="Close form" data-i18n-aria="closeForm">×</button>
+        <span class="eyebrow"><span class="eyebrow-line"></span> <span data-i18n="formEyebrow">ADD TO THE JOURNEY</span></span>
+        <h2 id="dialog-title" data-i18n-html="formTitle">Share your <em>story.</em></h2>
+        <p class="form-intro" data-i18n="formIntro">A place you loved, a moment you’ll remember. Let’s see Egypt through your eyes.</p>
         <label class="upload-area" for="photo-input" id="upload-area">
           <span class="upload-icon" aria-hidden="true">↑</span>
-          <strong id="upload-label">Drop a photo here, or <u>browse</u></strong>
-          <small>JPG, PNG or WEBP · up to 8 MB</small>
-          <img id="photo-preview" alt="Preview of the selected travel photo" hidden />
+          <strong id="upload-label"></strong>
+          <small data-i18n="uploadHint">JPG, PNG or WEBP · up to 8 MB</small>
+          <img id="photo-preview" alt="Preview of the selected travel photo" data-i18n-alt="photoPreview" hidden />
           <input id="photo-input" type="file" accept="image/jpeg,image/png,image/webp" required />
         </label>
         <div class="form-row">
-          <label>Your name<input id="visitor-name" name="name" maxlength="40" placeholder="e.g. Maya A." required /></label>
-          <label>Where did you go?
+          <label><span data-i18n="yourName">Your name</span><input id="visitor-name" name="name" maxlength="40" placeholder="e.g. Maya A." data-i18n-placeholder="namePlaceholder" required /></label>
+          <label><span data-i18n="whereVisit">Where did you go?</span>
             <select id="visit-place" name="place" required>
-              <option value="">Choose a place</option>
-              <option>Alexandria</option><option>Cairo</option><option>Giza</option><option>Hurghada</option><option>Luxor</option><option>Siwa Oasis</option><option>Aswan</option>
+              <option value="" data-i18n="choosePlace">Choose a place</option>
+              <option value="Alexandria" data-place-option="Alexandria">Alexandria</option><option value="Cairo" data-place-option="Cairo">Cairo</option><option value="Giza" data-place-option="Giza">Giza</option><option value="Hurghada" data-place-option="Hurghada">Hurghada</option><option value="Luxor" data-place-option="Luxor">Luxor</option><option value="Siwa Oasis" data-place-option="Siwa Oasis">Siwa Oasis</option><option value="Aswan" data-place-option="Aswan">Aswan</option>
             </select>
           </label>
         </div>
-        <label class="rating-label">Your rating <span id="rating-text">Choose a rating</span></label>
-        <div class="rating-input" role="group" aria-label="Rate this place from one to five stars">
+        <label class="rating-label"><span data-i18n="yourRating">Your rating</span><span id="rating-text">Choose a rating</span></label>
+        <div class="rating-input" role="group" aria-label="Rate this place from one to five stars" data-i18n-aria="ratePlace">
           <button type="button" data-rating="1" aria-label="1 star">★</button>
           <button type="button" data-rating="2" aria-label="2 stars">★</button>
           <button type="button" data-rating="3" aria-label="3 stars">★</button>
           <button type="button" data-rating="4" aria-label="4 stars">★</button>
           <button type="button" data-rating="5" aria-label="5 stars">★</button>
         </div>
-        <label>Your story <textarea id="story-text" name="story" maxlength="220" rows="3" placeholder="What made this place special?" required></textarea></label>
+        <label><span data-i18n="yourStory">Your story</span><textarea id="story-text" name="story" maxlength="220" rows="3" placeholder="What made this place special?" data-i18n-placeholder="storyPlaceholder" required></textarea></label>
         <p class="form-error" id="form-error" role="alert" hidden></p>
-        <button class="button button-dark submit-story" type="submit">Share your story <span aria-hidden="true">↗</span></button>
-        <p class="local-note">Stories are saved in this browser. Account-backed sharing needs a server.</p>
+        <button class="button button-dark submit-story" type="submit"><span data-i18n="shareStory">Share your story</span> <span aria-hidden="true">↗</span></button>
+        <p class="local-note" data-i18n="localNote">Stories are saved in this browser. Account-backed sharing needs a server.</p>
       </form>
     </dialog>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
-    <script src="https://accounts.google.com/gsi/client?hl=en" async defer></script>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
     <script src="app.js"></script>
   </body>
 </html>

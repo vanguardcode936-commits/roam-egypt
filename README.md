@@ -1,6 +1,7 @@
 # Roam Egypt
 
 A static travel-story site for exploring visitor photos, ratings, and places in Egypt.
+The interface is available in English and Arabic, with a right-to-left layout for Arabic.
 
 ## Publish with GitHub Pages
 
